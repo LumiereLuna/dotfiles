@@ -20,6 +20,16 @@ ps = push
 st = status
 sw = switch
 graph = log --graph --oneline --decorate=short
+
 [user]
-	name = Selene Tamez Galván
-	email = tg.sln255@gmail.com
+name = Selene Tamez Galván
+email = tg.sln255@gmail.com
+signingkey = ~/.ssh/id_ed25519_sk_1.pub
+[gpg]
+format = ssh
+[commit]
+gpgSign = true
+[tag]
+forceSignAnnotated = true
+[gpg "ssh"]
+allowedSignersFile = ~/.ssh/allowed_signers
